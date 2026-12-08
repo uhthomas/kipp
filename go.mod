@@ -9,7 +9,7 @@ require (
 	github.com/gabriel-vasile/mimetype v1.4.3
 	github.com/jackc/pgx/v4 v4.18.1
 	github.com/prometheus/client_golang v1.17.0
-	github.com/zeebo/blake3 v0.2.3
+	github.com/zeebo/blake3 v0.3.0
 	golang.org/x/sync v0.5.0
 )
 
@@ -39,7 +39,7 @@ require (
 	github.com/prometheus/procfs v0.11.1 // indirect
 	golang.org/x/crypto v0.14.0 // indirect
 	golang.org/x/net v0.17.0 // indirect
-	golang.org/x/sys v0.13.0 // indirect
+	golang.org/x/sys v0.30.0 // indirect
 	golang.org/x/text v0.13.0 // indirect
 	google.golang.org/protobuf v1.31.0 // indirect
 )
